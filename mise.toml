@@ -1,0 +1,7 @@
+[tools]
+"dotnet:fantomas" = "{{ read_json(path='.config/dotnet-tools.json')['tools']['fantomas']['version'] }}"
+"dotnet:easybuild.commitlinter" = "{{ read_json(path='.config/dotnet-tools.json')['tools']['easybuild.commitlinter']['version'] }}"
+"dotnet:easybuild.changeloggen" = "{{ read_json(path='.config/dotnet-tools.json')['tools']['easybuild.changeloggen']['version'] }}"
+"dotnet:husky" = "{{ read_json(path='.config/dotnet-tools.json')['tools']['husky']['version'] }}"
+"dotnet:markdownsnippets.tool" = "{{ read_json(path='.config/dotnet-tools.json')['tools']['markdownsnippets.tool']['version'] }}"
+"dotnet:dotnet-outdated-tool" = "{{ read_json(path='.config/dotnet-tools.json')['tools']['dotnet-outdated-tool']['version'] }}"
